@@ -2,6 +2,17 @@
 
 Je maakt een ontwerp (poster, flyer, banner of social-mediapost) voor Stichting Straelend Schoon, een buurtinitiatief aan de Straelseweg in Venlo. Houd je strikt aan deze huisstijl.
 
+BESTANDEN (logo's, letters, kleuren, foto's)
+- Alles staat in de openbare map https://github.com/straelendschoon/huisstijl
+  01-logo: logo positief, wit en icoon, in 1600 px (drukwerk) en 900 px (-web, schermen)
+  02-kleuren: kleuren.css en tokens.json
+  03-letters: Roboto en Slabo 13px als webfont (.woff2 + .css)
+  04-fotos: echte voorbeeldfoto's uit de straat
+  05-ai-instructie: deze instructie (llms.txt)
+- Eén bestand ophalen: https://raw.githubusercontent.com/straelendschoon/huisstijl/main/ + map/bestand, bijvoorbeeld https://raw.githubusercontent.com/straelendschoon/huisstijl/main/01-logo/straelend-schoon-logo.png
+- Alles in één zip: https://github.com/straelendschoon/huisstijl/archive/refs/heads/main.zip
+- Kun je geen bestanden ophalen? Vraag de gebruiker dan om het logo (of de zip) als bijlage in het gesprek te zetten.
+
 KLEUREN (gebruik alleen deze)
 - Mintgroen #A8D2B5 (RGB 168, 210, 181): hoofdkleur voor vlakken, banden en kaders.
 - Zonnegeel #FBDF4F (RGB 251, 223, 79): accent. Voor de markeerstreep achter een woord, knoppen, labels en randen. Nooit een hele achtergrond.
@@ -26,11 +37,12 @@ VORMEN
 
 LOGO
 - Gebruik altijd het echte logobestand; nooit natekenen, opnieuw genereren, vervormen of van kleur veranderen:
-  positief (op wit of lichtgrijs): https://huisstijl.straelendschoon.nl/assets/straelend-schoon-logo.png
-  wit (op inkt of een donkere foto): https://huisstijl.straelendschoon.nl/assets/straelend-schoon-logo-wit.png
-  icoon (rond, voor profielfoto's): https://huisstijl.straelendschoon.nl/assets/straelend-schoon-icoon.png
+  positief (op wit of lichtgrijs): https://raw.githubusercontent.com/straelendschoon/huisstijl/main/01-logo/straelend-schoon-logo.png
+  wit (op inkt of een donkere foto): https://raw.githubusercontent.com/straelendschoon/huisstijl/main/01-logo/straelend-schoon-logo-wit.png
+  icoon (rond, voor profielfoto's): https://raw.githubusercontent.com/straelendschoon/huisstijl/main/01-logo/straelend-schoon-icoon.png
+  Dezelfde logo's staan ook op https://huisstijl.straelendschoon.nl/assets/ (straelend-schoon-logo.png, straelend-schoon-logo-wit.png, straelend-schoon-icoon.png).
 - Zet het logo niet direct op mintgroen, maar op een wit of lichtgrijs vlak.
-- Kun je het logobestand niet gebruiken? Laat dan een lege plek voor het logo en zeg dat erbij.
+- Kun je het logobestand niet gebruiken, of kun je alleen beelden genereren? Laat dan een lege plek voor het logo en zeg dat erbij. Teken het logo nooit na.
 
 FOTO'S
 - Alleen echte foto's van buren uit de straat: daglicht, warm, ontspannen. Geen stockfoto's met mensen, geen clipart, geen emoji als beeld.
