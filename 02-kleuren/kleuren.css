@@ -1,0 +1,18 @@
+/* Straelend Schoon – huisstijlkleuren
+   Bron: huisstijl.straelendschoon.nl
+   Verhouding: ongeveer 60% licht, 25% mintgroen, 10% geel, 5% inkt. */
+:root {
+  --ss-groen: #A8D2B5;       /* Mintgroen, hoofdkleur. RGB 168, 210, 181. Tekst erop altijd inkt. */
+  --ss-geel: #FBDF4F;        /* Zonnegeel, accent. RGB 251, 223, 79. Nooit een hele achtergrond. */
+  --ss-zand: #E4E4E4;        /* Lichtgrijs donker, tweede achtergrond. */
+  --ss-zand-licht: #F4F4F4;  /* Lichtgrijs, paginagrond. */
+  --ss-wit: #FFFFFF;         /* Kaarten, formulieren, tekst op inkt. */
+  --ss-inkt: #121212;        /* Alle tekst, harde schaduw. */
+  --ss-logo-groen: #4EA135;  /* ALLEEN in het logo. Niet voor vlakken, knoppen of tekst. */
+
+  --ss-font-kop: "Roboto", "Helvetica Neue", Arial, sans-serif;   /* 600, hoofdletters */
+  --ss-font-accent: "Slabo 13px", Georgia, serif;                 /* laatste woord van een kop */
+
+  --ss-schaduw-hard: 12px 12px 0 #121212;
+  --ss-schaduw-polaroid: 14px 14px 0 #121212;
+}
